@@ -1,0 +1,37 @@
+## Independence Tests
+
+JAX-PCMCI ships three conditional independence tests. All inherit from
+`CondIndTest` and share common parameters:
+
+- `significance`: `'analytic'`, `'permutation'`, or `'bootstrap'`
+- `n_permutations`: number of permutations (used for permutation testing)
+- `alpha`: significance level
+- `random_seed`: reproducibility
+
+### ParCorr (Partial Correlation)
+Best for linear-Gaussian relationships and fast analytic p-values.
+
+Key parameters:
+- `robust`: use robust regression residuals (slower, more outlier resistant)
+
+### CMIKnn (Conditional Mutual Information with k-NN)
+Nonlinear test based on k-NN distances.
+
+Key parameters:
+- `k`: number of neighbors
+- `metric`: `'chebyshev'` (default, KSG) or `'euclidean'`
+- `standardize`: standardize inputs before distance calculations
+
+### GPDCond (Gaussian Process Distance Correlation)
+Nonlinear test using GP residuals + distance correlation.
+
+Key parameters:
+- `kernel`: `'rbf'`, `'matern32'`, `'matern52'`, or a custom callable
+- `length_scale`, `noise_var`: GP hyperparameters
+
+Usage:
+```python
+from jax_pcmci import CMIKnn
+
+test = CMIKnn(k=10, significance='permutation', n_permutations=200)
+```
