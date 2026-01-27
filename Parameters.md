@@ -8,7 +8,7 @@ This page summarizes the key parameters used across PCMCI, PCMCI+, and configura
 - `pc_alpha`: significance for PC condition-selection phase (`None` disables selection)
 - `max_conds_dim`: maximum conditioning set size
 - `max_conds_py`, `max_conds_px`: max conditions from target/source parents
-- `max_subsets`: limit on subsets tested in PC phase
+- `max_subsets`: limit on conditioning subsets tested per parent in PC phase (default `100`)
 - `alpha_level`: final significance level for MCI tests
 - `fdr_method`: `None`, `fdr_bh`, or `bonferroni`
 
@@ -26,7 +26,7 @@ This page summarizes the key parameters used across PCMCI, PCMCI+, and configura
 - `parallelization`: `'auto'`, `'vmap'`, `'pmap'`, `'sequential'`
 - `random_seed`: reproducibility
 - `jit_compile`: enable/disable JIT
-- `enable_x64`: enable 64-bit support in JAX
+- `enable_x64`: enable 64-bit support in JAX (also governs dtype selection)
 - `memory_efficient`: reduce memory usage
 - `batch_size`: batch size for independence tests
 - `progress_bar`: show progress bar

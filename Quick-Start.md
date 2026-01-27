@@ -33,7 +33,7 @@ Independence tests:
 from jax_pcmci import CMIKnn, GPDCond
 
 # Example: nonlinear CI testing via PCMCI
-pcmci_nl = PCMCI(datahandler, cond_ind_test=CMIKnn(k=10, significance='permutation', n_permutations=200))
+pcmci_nl = PCMCI(datahandler, cond_ind_test=CMIKnn(k=10))
 results_nl = pcmci_nl.run(tau_max=3)
 ```
 

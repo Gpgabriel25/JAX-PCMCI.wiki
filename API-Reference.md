@@ -6,7 +6,7 @@
   - `from jax_pcmci import PCMCIConfig, set_device, get_device_info`
 
 - Algorithms
-  - `PCMCI(...).run(tau_max=..., tau_min=..., pc_alpha=..., alpha_level=..., fdr_method=...)`
+  - `PCMCI(...).run(tau_max=..., tau_min=..., pc_alpha=..., max_subsets=..., alpha_level=..., fdr_method=...)`
   - `PCMCIPlus(...).run(tau_max=..., tau_min=0, pc_alpha=..., alpha_level=..., fdr_method=..., orientation_alpha=...)`
 
 - Results
@@ -27,3 +27,4 @@
   - `batch_independence_tests()`, `benchmark_parallel_modes()`
   - `chunked_vmap()`, `get_optimal_chunk_size()`
   - `DataHandler`, `TimeSeriesData`
+  - `DataHandler.precompute_lagged_data()`, `DataHandler.clear_cache()`

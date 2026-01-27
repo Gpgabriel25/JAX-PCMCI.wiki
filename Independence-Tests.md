@@ -21,6 +21,8 @@ Key parameters:
 - `k`: number of neighbors
 - `metric`: `'chebyshev'` (default, KSG) or `'euclidean'`
 - `standardize`: standardize inputs before distance calculations
+- `significance`: `'analytic'` (default, chi-squared) or `'permutation'` (higher accuracy)
+- `n_permutations`: number of permutations (only used when `significance='permutation'`)
 
 ### GPDCond (Gaussian Process Distance Correlation)
 Nonlinear test using GP residuals + distance correlation.
@@ -33,5 +35,9 @@ Usage:
 ```python
 from jax_pcmci import CMIKnn
 
-test = CMIKnn(k=10, significance='permutation', n_permutations=200)
+# Analytic p-values (default)
+test = CMIKnn(k=10)
+
+# Permutation testing (higher accuracy, slower)
+# test = CMIKnn(k=10, significance='permutation', n_permutations=200)
 ```

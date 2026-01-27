@@ -8,3 +8,9 @@
 
 Run any example from the repo root, e.g.:
 `python examples/example_linear_var.py`
+
+Benchmark environment knobs (optional):
+- `PCMCI_BENCH_DEVICE`: `auto`, `cpu`, `gpu`, `tpu`
+- `PCMCI_BENCH_PRECISION`: `float32` or `float64`
+- `PCMCI_BENCH_SKIP_CMI`: `1` to skip CMI-kNN section
+- `PCMCI_BENCH_TIMEOUT`: per-section timeout in seconds

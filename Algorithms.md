@@ -9,8 +9,12 @@ PCMCI combines a PC-style condition selection phase with a final MCI test phase.
 Key parameters (see [[Parameters]]):
 - `tau_max`, `tau_min`: tested lag range (PCMCI defaults to lagged-only with `tau_min=1`).
 - `pc_alpha`: significance for PC phase (use `None` to skip selection).
+- `max_subsets`: cap on conditioning subsets tested per parent in the PC phase (samples when combinatorial).
 - `alpha_level`: final significance for MCI tests.
 - `fdr_method`: `None`, `fdr_bh`, or `bonferroni`.
+
+Implementation notes:
+- If the chosen test implements `run_batch`, PCMCI uses batch MCI by default to accelerate GPU/TPU execution.
 
 ### PCMCI+ (lagged + contemporaneous)
 PCMCI+ extends PCMCI to allow $\tau=0$ links and adds an orientation phase.
