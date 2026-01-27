@@ -22,16 +22,20 @@ This page summarizes the key parameters used across PCMCI, PCMCI+, and configura
 - `orientation_alpha`: significance for orientation tests (defaults to `pc_alpha`)
 
 ### Global configuration (PCMCIConfig)
-- `precision`: `'float32'` or `'float64'`
+- `precision`: `'float32'` or `'float64'` (default `'float32'`)
 - `parallelization`: `'auto'`, `'vmap'`, `'pmap'`, `'sequential'`
 - `random_seed`: reproducibility
 - `jit_compile`: enable/disable JIT
-- `enable_x64`: enable 64-bit support in JAX (also governs dtype selection)
+- `enable_x64`: enable 64-bit support in JAX (also governs dtype selection; default `False`)
 - `memory_efficient`: reduce memory usage
 - `batch_size`: batch size for independence tests
 - `progress_bar`: show progress bar
 - `verbosity`: 0–3
 - `cache_results`: cache intermediates
+- `cache_max_entries`: maximum cached variable-pair slices (default `4096`)
+- `gpu_preallocate`: whether JAX preallocates GPU memory (default `True`)
+- `gpu_memory_fraction`: fraction of GPU memory to allocate (default `None`)
+- `gpu_allocator`: GPU allocator backend, `'platform'` or `'bfc'` (default `None`)
 
 ### Parallel configuration (ParallelConfig)
 - `mode`: `'auto'`, `'vmap'`, `'pmap'`, `'sequential'`

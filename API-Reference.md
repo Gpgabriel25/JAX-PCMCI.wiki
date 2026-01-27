@@ -28,3 +28,4 @@
   - `chunked_vmap()`, `get_optimal_chunk_size()`
   - `DataHandler`, `TimeSeriesData`
   - `DataHandler.precompute_lagged_data()`, `DataHandler.clear_cache()`
+  - `DataHandler.get_variable_pair_batch()`

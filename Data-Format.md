@@ -27,6 +27,13 @@ Internally a boolean mask is built to exclude missing observations.
 - `'robust'`
 - `False` or `None`
 
+### Caching and batching
+`DataHandler` caches lagged data cubes and (optionally) variable-pair slices when
+`PCMCIConfig.cache_results` is enabled. Use:
+- `precompute_lagged_data(tau_max)` to warm caches before running PCMCI/PCMCI+.
+- `clear_cache()` to free cached lagged and pair slices.
+- `get_variable_pair_batch()` for batched extraction of test inputs.
+
 ### Minimal example
 ```python
 import jax

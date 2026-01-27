@@ -15,6 +15,8 @@ Key parameters (see [[Parameters]]):
 
 Implementation notes:
 - If the chosen test implements `run_batch`, PCMCI uses batch MCI by default to accelerate GPU/TPU execution.
+- PCMCI and PCMCI+ precompute lagged data internally to avoid repeated construction.
+- Batching in PC and MCI phases is memory-aware when `batch_size` is not explicitly set.
 
 ### PCMCI+ (lagged + contemporaneous)
 PCMCI+ extends PCMCI to allow $\tau=0$ links and adds an orientation phase.
