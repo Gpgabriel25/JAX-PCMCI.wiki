@@ -17,6 +17,7 @@ This page summarizes the key parameters used across PCMCI, PCMCI+, and configura
 - `tau_min`: minimum time lag (default `0` to include contemporaneous links)
 - `pc_alpha`: significance for skeleton discovery
 - `max_conds_dim`, `max_conds_py`, `max_conds_px`: conditioning limits
+- `max_subsets`: limit on conditioning subsets tested per parent in the PC phase (default `100`)
 - `alpha_level`: final significance level for MCI tests
 - `fdr_method`: `None`, `fdr_bh`, or `bonferroni`
 - `orientation_alpha`: significance for orientation tests (defaults to `pc_alpha`)
@@ -28,7 +29,7 @@ This page summarizes the key parameters used across PCMCI, PCMCI+, and configura
 - `jit_compile`: enable/disable JIT
 - `enable_x64`: enable 64-bit support in JAX (also governs dtype selection; default `False`)
 - `memory_efficient`: reduce memory usage
-- `batch_size`: batch size for independence tests
+- `batch_size`: batch size for independence tests (when `None`, auto-sizes based on memory)
 - `progress_bar`: show progress bar
 - `verbosity`: 0–3
 - `cache_results`: cache intermediates

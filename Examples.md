@@ -22,5 +22,6 @@ Speed benchmark environment knobs (optional):
 - `PCMCI_SPEED_TAU_MAX`: maximum lag
 - `PCMCI_SPEED_PC_ALPHA`: PC alpha
 - `PCMCI_SPEED_ALPHA_LEVEL`: MCI alpha
+- `PCMCI_SPEED_MAX_CONDS_DIM`: max conditioning set size
 - `PCMCI_SPEED_DEVICE`: `cpu`, `gpu`, `tpu`, `auto`
 - `PCMCI_SPEED_WARMUP`: `1` to run a warmup pass

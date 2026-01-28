@@ -1,6 +1,6 @@
 ## Independence Tests
 
-JAX-PCMCI ships three conditional independence tests. All inherit from
+JAX-PCMCI ships four conditional independence tests. All inherit from
 `CondIndTest` and share common parameters:
 
 - `significance`: `'analytic'`, `'permutation'`, or `'bootstrap'`
@@ -40,4 +40,19 @@ test = CMIKnn(k=10)
 
 # Permutation testing (higher accuracy, slower)
 # test = CMIKnn(k=10, significance='permutation', n_permutations=200)
+```
+
+### CMISymbolic (Symbolic Conditional Mutual Information)
+Fast discretized CMI estimator for nonlinear dependencies.
+
+Key parameters:
+- `n_symbols`: number of symbols/bins used for discretization
+- `significance`: `'analytic'` or `'permutation'`
+- `n_permutations`: used only when `significance='permutation'`
+
+Usage:
+```python
+from jax_pcmci import CMISymbolic
+
+test = CMISymbolic(n_symbols=6)
 ```

@@ -1,6 +1,6 @@
 ## JAX-PCMCI
 
-JAX-accelerated causal discovery for time series using PCMCI and PCMCI+. Includes ParCorr, CMIKnn, and GPDCond independence tests, plus parallel helpers and ready-to-run examples.
+JAX-accelerated causal discovery for time series using PCMCI and PCMCI+. Includes ParCorr, CMIKnn, CMISymbolic, and GPDCond independence tests, plus parallel helpers and ready-to-run examples.
 
 ### Start here
 - [[Installation]]
