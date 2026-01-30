@@ -29,3 +29,5 @@
   - `DataHandler`, `TimeSeriesData`
   - `DataHandler.precompute_lagged_data()`, `DataHandler.clear_cache()`
   - `DataHandler.get_variable_pair_batch()`
+  - `precompile.precompile_pcmci()`, `precompile.warmup_common_configs()`
+  - `precompile.clear_cache()`
